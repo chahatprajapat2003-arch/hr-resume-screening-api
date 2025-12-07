@@ -36,7 +36,7 @@ load_model()
 def home():
     return jsonify({
         "api": "HR Resume Screening API",
-        "version": "3.0.0 (Hybrid Model)",
+        "version": "1.0.0",
         "status": "Online",
         "model_loaded": pipeline is not None
     })
@@ -60,7 +60,6 @@ def predict():
         "certifications": "AWS",
         "projects_count": 8,
         "salary": 90000,
-        "ai_score": 85  <-- Optional: Only if you kept this feature
     }
     """
     try:
