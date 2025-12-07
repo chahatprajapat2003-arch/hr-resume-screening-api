@@ -1,0 +1,14 @@
+{
+    "model_name": "RandomForest_Hybrid",
+    "accuracy": 0.875,
+    "input_columns": [
+        "Job Role",
+        "Skills",
+        "Education",
+        "Certifications",
+        "Experience (Years)",
+        "Projects Count",
+        "AI Score (0-100)",
+        "Salary Expectation ($)"
+    ]
+}
